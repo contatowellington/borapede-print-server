@@ -1,0 +1,4 @@
+*.exe
+*.syso
+installer/Output/
+borapede.ico
